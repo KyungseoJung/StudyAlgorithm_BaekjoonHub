@@ -8,6 +8,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/KyungseoJung/StudyAlgorithm_BaekjoonHub/tree/main/0009-palindrome-number/) | Easy |
+| [0066-plus-one](https://github.com/KyungseoJung/StudyAlgorithm_BaekjoonHub/tree/main/LeetCode/Easy/0066-plus-one/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -16,6 +17,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KyungseoJung/StudyAlgorithm_BaekjoonHub/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/KyungseoJung/StudyAlgorithm_BaekjoonHub/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/KyungseoJung/StudyAlgorithm_BaekjoonHub/tree/main/LeetCode/Easy/0035-search-insert-position/) | Easy |
+| [0066-plus-one](https://github.com/KyungseoJung/StudyAlgorithm_BaekjoonHub/tree/main/LeetCode/Easy/0066-plus-one/) | Easy |
 | [0217-contains-duplicate](https://github.com/KyungseoJung/StudyAlgorithm_BaekjoonHub/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
