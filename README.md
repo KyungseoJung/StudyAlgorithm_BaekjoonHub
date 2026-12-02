@@ -9,6 +9,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/KyungseoJung/StudyAlgorithm_BaekjoonHub/tree/main/0009-palindrome-number/) | Easy |
 | [0066-plus-one](https://github.com/KyungseoJung/StudyAlgorithm_BaekjoonHub/tree/main/LeetCode/Easy/0066-plus-one/) | Easy |
+| [3783-mirror-distance-of-an-integer](https://github.com/KyungseoJung/StudyAlgorithm_BaekjoonHub/tree/main/LeetCode/Easy/3783-mirror-distance-of-an-integer/) | Easy |
 | [3945-digit-frequency-score](https://github.com/KyungseoJung/StudyAlgorithm_BaekjoonHub/tree/main/LeetCode/Easy/3945-digit-frequency-score/) | Easy |
 ## Array
 | Problem Name | Difficulty |
