@@ -58,10 +58,11 @@ int main()
 		{
 			startTime[1] += 60;
 			startTime[0] -= 1;
-			if (startTime[0] < 0)
-			{
-				startTime[0] += 24;	// -1이면 23이 되도록
-			}
+            // 아래의 경우는 사실 나타날 일이 거의 없다. 초, 분, 시 모두 시작 시간이 더 작을 일이 없기 때문(이미 맨 처음 24를 더해주고 시작했기 때문에)
+//			if (startTime[0] < 0)
+//			{
+//				startTime[0] += 24;	// -1이면 23이 되도록
+//			}
 		}
 	}
 	// 초 넣어주기
@@ -81,10 +82,11 @@ int main()
 	{
 		startTime[1] += 60;
 		startTime[0] -= 1;
-		if (startTime[0] < 0)
-		{
-			startTime[0] += 24;
-		}
+            // 아래의 경우는 사실 나타날 일이 거의 없다. 초, 분, 시 모두 시작 시간이 더 작을 일이 없기 때문(이미 맨 처음 24를 더해주고 시작했기 때문에)
+//		if (startTime[0] < 0)
+//		{
+//			startTime[0] += 24;
+//		}
 	}
 	int leftMinute = startTime[1] - presentTime[1];
 	// 분 넣기
