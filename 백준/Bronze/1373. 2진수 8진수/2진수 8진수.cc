@@ -53,7 +53,8 @@ int main()
 	string s8 = "";
 	for (int i = 0; i < d8.size(); i++)
 	{
-		s8 += to_string(d8[i]);
+		//s8 += to_string(d8[i]);
+		s8.push_back(char('0' + d8[i]));
 	}
 
 	cout << s8;
